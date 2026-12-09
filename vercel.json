@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/",
+      "destination": "/ahmed_usman_ansha_mudassir_interactive_wedding_invitation.html"
+    }
+  ]
+}
